@@ -1,4 +1,4 @@
-# AI Data Annotation & Quality Operations Portfolio
+# AI Data Annotation & Global Operations Portfolio
 
 **Owner:** Amani Talluri | Operations & AI Data Annotation Team Lead  
 **LinkedIn:** [linkedin.com/in/amani-t-9b0989447](https://www.linkedin.com/in/amani-t-9b0989447) | **Contact:** atalluri42@gmail.com  
@@ -6,65 +6,60 @@
 ---
 
 ## Overview
-This repository showcases production-grade operational frameworks, Standard Operating Procedures (SOPs), Quality Assurance (QA) audit, and SLA governance trackers for high-volume **AI Data Annotation, Computer Vision (2D/3D Bounding Boxes), GIS Mapping, and LLM / RLHF Evaluation** workflows.
+This repository showcases production-grade operational frameworks, Standard Operating Procedures (SOPs), Quality Assurance (QA) audit rubrics, and global governance models built over **8+ years** of leading multi-pod AI/ML data annotation and service delivery teams across **India, EMEA, Poland, Costa Rica, and Romania**.
 
 ---
 
 ## Repository Contents
-1. **Multimodal Annotation SOP & Edge-Case Taxonomy** (2D/3D Bounding Box Drawing, Object Labeling, GIS POI & LLM Evaluation)
-2. **Sample QA Gold-Standard Audit Dataset:** [`qa_audit_sample_dataset.csv`](./qa_audit_sample_dataset.csv)
-3. **Multi-Pod SLA, Throughput & Shrinkage Governance Model**
+1. **Multi-Domain AI/ML Data Annotation Workflows** (Computer Vision, 3D LiDAR, Hardware Defect Detection, Smart Home & Monodomain Classification)
+2. **Global Operations, WFM & Client Governance Model** (WBRs, Change Management, Cross-Regional Training, Cab Rostering & Shrinkage Control)
+3. **Sample QA Gold-Standard Audit Dataset:** [`qa_audit_sample_dataset.csv`](./qa_audit_sample_dataset.csv)
 
 ---
 
-## 1. Annotation Guidelines & Operational Workflows
+## 1. Multi-Domain AI/ML Annotation & QA Workflows
 
-### A. Computer Vision: 2D & 3D Bounding Box Annotation (Object of Interest)
-* **Objective:** Identify every object of interest (`Vehicle_Car`, `Vehicle_Truck`, `Pedestrian`, `Cyclist_TwoWheeler`, `Traffic_Sign`) across image frames and LiDAR sequences, draw tight bounding boxes/cuboids, and verify class labels.
-* **Team Execution & QA Checkpoints:**
-  * **Drawing Bounding Boxes:** Annotators draw tight 2D bounding boxes and 3D cuboids around the outermost visible edges of each object of interest without clipping object boundaries or leaving excessive background padding (>5 px / >5 cm tolerance).
-  * **Object Label & Attribute Verification:** Annotators and QA reviewers check that every drawn bounding box carries the exact class label, occlusion state (`None`, `Partial <50%`, `Heavy >50%`), and truncation tag.
-  * **Missed Object & False Positive Checks:** QA auditors inspect every frame to ensure no valid objects of interest are left unlabeled (False Negatives) and no background reflections/shadows are boxed (False Positives).
-  * **Multi-Frame Tracking Consistency:** Verify that each annotated object keeps a consistent Track ID across sequential video/LiDAR frames.
+### A. Autonomous Driving & 3D LiDAR / 2D Vision
+* **3D LiDAR Cuboid & Sensor Fusion:** Annotated dynamic road agents (`Vehicles`, `Pedestrians`, `Cyclists`) across sequential point-cloud frames with strict bounding tightness and multi-frame Track ID consistency.
+* **2D Bounding Box & Vehicle Indicator Detection:** Drew tight bounding boxes around objects of interest and annotated granular vehicle states, including **turn signals, brake lights, hazard indicators**, occlusion levels, and truncation tags.
 
-### B. LLM & RLHF Label Checking and Response Evaluation
-* **Objective:** Check and validate model-generated labels, prompt-response pairs, and safety classifications to train and fine-tune Large Language Models (LLMs).
-* **Team Execution & QA Checkpoints:**
-  * **LLM Label & Intent Verification:** Reviewers check whether the assigned topic, intent, sentiment, or safety label accurately matches the user prompt and model output.
-  * **Pairwise Response Ranking:** Annotators compare Response A vs. Response B across instruction adherence, factual grounding, safety compliance, and conciseness.
-  * **Hallucination & Policy Audit:** QA checks every preferred response claim-by-claim against source context to flag factual hallucinations, policy violations, or formatting errors.
+### B. Hardware & Device Defect Annotation
+* **iPad / iPhone Screen Defect Detection:** Identified, localized, and classified display anomalies (dead pixels, backlight bleed, micro-scratches, mura defects, and touch-sensor artifacts) using standardized severity rubrics.
+* **HomeKit & HomeLab Electronics:** Annotated smart-home devices, sensor triggers, hardware states, and IoT interaction logs for device-recognition and automation models.
 
-### C. GIS Point-of-Interest (POI) & Mapping Verification
-* **Objective:** Validate business existence, rooftop coordinates, category labels, and operating status against ground-truth sources.
-* **Decision Rules:**
-  * `Verified_Active`: Business name, category label, and rooftop pin match authoritative sources within a 15-meter tolerance.
-  * `Pin_Adjusted`: Active business confirmed, but coordinate pin falls on road centerlines or adjacent parcels instead of the primary building rooftop.
-  * `Closed_Relocated`: Permanent closure or relocation confirmed via official storefront imagery or municipal records.
-  * `Duplicate_Merged`: Multiple listings represent the exact same entity at the same physical coordinate.
+### C. Monodomain & Human-Centric Classification Workflows
+* **Human Annotation & Pose/Attribute Tagging:** Annotated human subjects, body keypoints, gestures, demographic/attribute tags, and interaction states under strict privacy and policy guidelines.
+* **Monodomain Object Taxonomies:** Built and audited domain-specific annotation guidelines across **Human Monodomain**, **Animal Monodomain**, and **Sculpture Monodomain** datasets—resolving fine-grained visual edge cases and inter-class ambiguities.
+
+### D. LLM / RLHF & GIS Mapping Workflows
+* **LLM Label & Response Evaluation:** Validated model-generated intent, safety, and topic labels alongside pairwise response ranking for factual accuracy and hallucination control.
+* **GIS Point-of-Interest (POI) Verification:** Verified rooftop coordinates, business status, and address accuracy against ground-truth sources.
 
 ---
 
-## 2. Quality Assurance (QA) & Calibration Framework
+## 2. End-to-End Operations, WFM & Global Team Leadership
 
-| Defect Code | Workflow | Severity | Root Cause & Corrective Action |
+### Global Cross-Regional Delivery & Training
+* **Regions Supported:** Managed cross-functional alignment, ramp-ups, and new AI/ML project onboarding across **EMEA, Poland, Costa Rica, and Romania**.
+* **Training & SOP Development:** Authored end-to-end Standard Operating Procedures (SOPs), visual edge-case guides, and Training Need Analysis (TNA) modules to certify new regional teams on complex AI/ML guidelines.
+* **Calibration & Change Management:** Led weekly client and internal QA calibration sessions to align global teams on guideline updates, edge-case rulings, and change management rollouts.
+
+### Client Governance & WBR Reporting
+* **Client & Stakeholder Management:** Acted as primary operational point of contact for global Program Managers and client stakeholders.
+* **Weekly Business Reviews (WBRs):** Designed executive PowerPoint (PPT) presentations and MIS dashboards covering throughput, quality trends, root cause analysis (5 Why & Fishbone), and corrective action plans.
+
+### Workforce Management (WFM) & People Operations
+* **Floor & Transport Logistics:** Took full ownership of shift scheduling, attendance tracking, **shrinkage control**, and **cab scheduling & transport rostering** to guarantee uninterrupted SLA coverage.
+* **Quality Audits & 1-on-1 Coaching:** Conducted daily quality checks, facilitated structured **1-on-1 feedback sessions**, and drafted **Key Performance Indicator (KPI) scorecards** to drive accountability, skill growth, and attrition reduction.
+
+---
+
+## 3. Quality Assurance (QA) & Defect Taxonomy
+
+| Defect Code | Project Domain | Severity | Root Cause & Corrective Action |
 | :--- | :--- | :--- | :--- |
-| `Loose_Or_Clipped_BBox` | 2D/3D Bounding Box | Major | Zoom-level enforcement and refresher coaching on tight bounding box edges around objects of interest |
-| `Missed_Object_Of_Interest` | 2D/3D Bounding Box | Critical | Grid-scan frame checklist before submission to eliminate unlabeled objects |
-| `Incorrect_Object_Or_LLM_Label` | BBox & LLM Labeling | Critical | Weekly label taxonomy calibration and dual-review on ambiguous edge cases |
-| `Hallucination_Overlooked` | LLM | Critical | Mandatory claim-by-claim source verification before approving LLM labels |
-| `Rooftop_Pin_Offset` | GIS POI | Major | Refresher coaching |
-
-### Key Quality Metrics Tracked
-* **IoU (Intersection over Union) & Box Accuracy:** Measures how tightly annotators draw bounding boxes compared to QA gold-standard boxes.
-* **First-Time Right (FTR %):** Percentage of annotated frames and LLM tasks passing initial QA audit without rework.
-
----
-
-## 3. Multi-Pod Operations & SLA Governance (60+ Headcount Model)
-
-* **Pod Structure:** 3 Delivery Pods (60-66 annotators + 3 Pod Lead + 5 QA SMEs per Pod).
-* **Daily Cadence:**
-  * **09:30 AM:** Daily standup reviewing prior-day SOP, Work Allocation, HC deployment, throughput, AHT variance, bounding box/label accuracy and rework backlog.
-  * **02:00 PM:** Mid-day shrinkage & queue health check with Workforce Management (WFM).
-  * **05:30 PM:** End-of-day MIS dashboard publication and client escalation closure log.
-* **Weekly / Monthly Governance (WBR & MBR):** Root Cause Analysis (5 Why & Fishbone) on top defect drivers, Training Need Analysis (TNA), and calibration sign-off with client stakeholders.
+| `Loose_Or_Clipped_BBox` | Vehicles / Pedestrians / 3D LiDAR | Major | Zoom-level enforcement and bounding tightness calibration |
+| `Indicator_State_Missed` | Vehicle Indicators | Major | Frame-by-frame temporal verification before finalizing state labels |
+| `Screen_Defect_Misclassified` | iPad / iPhone Screen Defects | Critical | Reference gallery calibration on subtle mura vs. scratch artifacts |
+| `Monodomain_Edge_Case_Error` | Human / Animal / Sculpture Monodomain | Major | SOP visual decision-tree updates and regional refresher training |
+| `Wrong_Object_Or_LLM_Label` | Human Annotation & LLM Eval | Critical | Dual-review audit sampling and claim-by-claim verification |
